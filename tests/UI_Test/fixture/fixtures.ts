@@ -1,9 +1,9 @@
-import {test as base} from 'playwright-bdd';
+import { test as base } from 'playwright-bdd';
 import * as pages from '../page/index';
-import {Page} from '@playwright/test';
+import { Page } from '@playwright/test';
 
 type MyFixtures = {
-    loginPage: pages.LoginPage;
+  loginPage: pages.LoginPage;
 };
 
 const createTestFunction =
@@ -22,4 +22,3 @@ export const test = base.extend<MyFixtures>({
 //     loginPage: async ({page}, use) =>{
 //         const loginObj = new pages.LoginPage(page);
 //         await use(loginObj);}});
-

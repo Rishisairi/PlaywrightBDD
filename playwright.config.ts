@@ -21,7 +21,7 @@ export default defineConfig({
 
   use: {
     trace: 'on-first-retry',
-    headless: false
+    headless: false,
   },
 
   projects: [
@@ -39,5 +39,5 @@ export default defineConfig({
     //   name: 'webkit',
     //   use: { ...devices['Desktop Safari'] },
     // }
-  ]
+  ],
 });
